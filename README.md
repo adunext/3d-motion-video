@@ -39,7 +39,7 @@ flowchart LR
 
 ## 联合研发
 
-本技术方案由 阿杜、Motionrises、MotionGit、GPT 6.3 Astra、Claude Fable 5.2 联合研发推出。
+本技术方案由 阿杜、Motionrises、MotionGit、GPT 6.3 Astra、Claude Fable 5.2、Aripu 1.1 联合研发推出。
 
 ## 许可
 

@@ -1,10 +1,22 @@
 # 3D Motion Video · 0.1 Beta
 
-[中文](README.md) · [Technical principles (Chinese)](PRINCIPLES.md) · [Verification (Chinese)](CHECKS.md)
+[中文](README.md) · [Skill](skills/3d-motion-video/SKILL.md) · [Technical principles (Chinese)](PRINCIPLES.md) · [Verification (Chinese)](CHECKS.md)
 
 What should a talking-head video show when a camera leaves its screen for three seconds and comes back? How can a change in a data series update both an object's height and its label?
 
-This draft describes a shared timeline for speech, media surfaces, objects, camera motion, captions and audio. It publishes the design principles and observable checks. Scene templates, assets, product code and runtime implementations remain outside this release. The draft does not define a portable file format.
+This draft describes a shared timeline for speech, media surfaces, objects, camera motion, captions and audio. It includes the design principles, observable checks and an installable Agent Skill. Scene templates, assets, product code and runtime implementations remain outside this release. The draft does not define a portable file format.
+
+## Install the Skill
+
+Ask Codex to install the Skill from [skills/3d-motion-video](https://github.com/adunext/3d-motion-video/tree/main/skills/3d-motion-video), then restart Codex. For a manual installation, [download the 0.1 Beta Skill](https://github.com/adunext/3d-motion-video/releases/download/v0.1.0-beta.1/3d-motion-video-skill.zip) and extract the `3d-motion-video` folder into `$CODEX_HOME/skills/` (default `~/.codex/skills/`).
+
+```text
+Use $3d-motion-video to storyboard “In five years we grew from one store to ten.”
+Plan a 10-second vertical shot at 60 fps. Show how the numbers drive the scene,
+then identify what to check if the count changes to twelve.
+```
+
+With text alone, the Skill produces a shot plan with estimated timings. Supply timecodes, recordings or an existing project to refine or check the result. Rendering requires your own assets and rendering environment.
 
 ## The model
 
@@ -27,4 +39,4 @@ The [Chinese draft](PRINCIPLES.md) describes the model in detail. Feedback on ti
 
 ## License
 
-The documentation in this repository is available under the [Apache License 2.0](LICENSE).
+The protocol documents and Skill are available under the [Apache License 2.0](LICENSE).

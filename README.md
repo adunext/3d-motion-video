@@ -1,12 +1,33 @@
 # 3D 视频模板协议 · 0.1 Beta
 
-**3D Motion Video**　·　[技术原理](PRINCIPLES.md)　·　[验证方法](CHECKS.md)　·　[English](README.en.md)
+**3D Motion Video**　·　[安装 Skill](#安装-skill)　·　[技术原理](PRINCIPLES.md)　·　[验证方法](CHECKS.md)　·　[English](README.en.md)
 
 讲到一个数字时，场景里的物体能不能长到对应的高度？镜头离开说话的人，再绕回来时，屏幕上的口型能不能仍和旁白对上？
 
 这份草案提出一个办法。把口播视频放在三维空间的一块真实表面上，把文案里的信息绑定到可替换的参数，让镜头、画面、声音共用同一条时间轴。创作者换一段口播或一组数据，就可以沿用已经设计好的空间和运镜。
 
-**本次开放范围**　0.1 Beta 公开技术原理、术语和可重复的验证方法。具体场景模板、模型、媒体、运行时和产品源码均未收录。本版也没有规定可直接导入某款软件的文件格式。
+**本次开放范围**　0.1 Beta 公开技术原理、验证方法和 [3D 口播 Skill](skills/3d-motion-video/SKILL.md)。具体场景模板、模型、媒体、运行时和产品源码均未收录。本版也没有规定可直接导入某款软件的文件格式。
+
+## 安装 Skill
+
+把下面这句话发给 Codex，安装后重启 Codex。
+
+```text
+请从 https://github.com/adunext/3d-motion-video/tree/main/skills/3d-motion-video 安装 3d-motion-video 这个 Skill。
+```
+
+也可以[下载 0.1 Beta 的 Skill 压缩包](https://github.com/adunext/3d-motion-video/releases/download/v0.1.0-beta.1/3d-motion-video-skill.zip)，解压后把内含 `SKILL.md` 的 `3d-motion-video` 文件夹放入 `$CODEX_HOME/skills/`（默认 `~/.codex/skills/`）。其他支持 Agent Skills 的工具可按各自的目录约定安装。
+
+## 第一次使用
+
+```text
+用 $3d-motion-video 把这句口播拆成 3D 分镜。
+“五年里，我们从一家店开到了十家。”
+画幅 9:16，时长 10 秒，60 fps。请标出重读词、空间动作、
+镜头衔接、可替换的数字，以及换成十二家后要复查的画面。
+```
+
+只有文案时，Skill 会给出带估时的分镜与检查项。提供实际录音、时间码或工程后，可以继续校准或检查实现。输出视频需要另备素材与渲染环境。这个 Skill 独立于阿杜导演，可单独使用。
 
 ## 一帧怎样生成
 
@@ -43,4 +64,4 @@ flowchart LR
 
 ## 许可
 
-本仓库内的文档采用 [Apache License 2.0](LICENSE)。
+本仓库内的协议文档和 Skill 采用 [Apache License 2.0](LICENSE)。

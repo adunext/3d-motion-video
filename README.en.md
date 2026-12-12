@@ -21,9 +21,9 @@ For example, a clip starting at timeline second 4 with source offset 1.5 and nor
 
 The [Chinese draft](PRINCIPLES.md) describes the model in detail. Feedback on timing, input replacement and reproducibility is welcome through [Issues](https://github.com/adunext/3d-motion-video/issues). Share observations and numbers without private footage or project files.
 
-## Credits
+## Acknowledgments
 
-Jointly developed and released by 阿杜, Motionrises, MotionGit, GPT 6.3 Astra, Claude Fable 5.2, and Aripu 1.1.
+阿杜 · Motionrises · MotionGit · GPT 6.3 Astra · Claude Fable 5.2 · Aripu 1.1
 
 ## License
 

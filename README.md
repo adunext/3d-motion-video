@@ -37,9 +37,9 @@ flowchart LR
 
 0.1 Beta 是技术原理草案。欢迎通过 [Issues](https://github.com/adunext/3d-motion-video/issues) 讨论时间边界、素材替换和跨渲染器一致性。提交问题时，请写明输入条件、目标时刻、预期结果和实际结果。请勿附带未获授权的素材或私有工程。
 
-## 联合研发
+## 致谢
 
-本技术方案由 阿杜、Motionrises、MotionGit、GPT 6.3 Astra、Claude Fable 5.2、Aripu 1.1 联合研发推出。
+阿杜 · Motionrises · MotionGit · GPT 6.3 Astra · Claude Fable 5.2 · Aripu 1.1
 
 ## 许可
 

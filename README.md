@@ -2,11 +2,19 @@
 
 **3D Motion Video**　·　[安装 Skill](#安装-skill)　·　[技术原理](PRINCIPLES.md)　·　[验证方法](CHECKS.md)　·　[English](README.en.md)
 
+## [下载《2026 时光列车》开源模板](https://github.com/adunext/3d-motion-video/releases/download/time-train-v1.0.0/time-train-2026.motion)
+
+换上 12 张照片和 12 段视频，做一趟自己的年度列车。在阿杜导演中打开模板，或让能操作本地文件的 AI 助手帮你换片。
+
+[换片步骤与助手脚本](templates/time-train/) · [预览 13.5 秒](https://github.com/adunext/3d-motion-video/releases/download/time-train-v1.0.0/time-train-preview.mp4)
+
+## 协议与 Skill
+
 讲到一个数字时，场景里的物体能不能长到对应的高度？镜头离开说话的人，再绕回来时，屏幕上的口型能不能仍和旁白对上？
 
 这份草案提出一个办法。把口播视频放在三维空间的一块真实表面上，把文案里的信息绑定到可替换的参数，让镜头、画面、声音共用同一条时间轴。创作者换一段口播或一组数据，就可以沿用已经设计好的空间和运镜。
 
-**本次开放范围**　0.1 Beta 公开技术原理、验证方法和 [3D 口播 Skill](skills/3d-motion-video/SKILL.md)。具体场景模板、模型、媒体、运行时和产品源码均未收录。本版也没有规定可直接导入某款软件的文件格式。
+**本次开放范围**　0.1 Beta 公开技术原理、验证方法和 [3D 口播 Skill](skills/3d-motion-video/SKILL.md)。时光列车是单独发布的开源示例，采用阿杜导演的 .motion 工程格式。协议本身不限定软件。
 
 ## 安装 Skill
 

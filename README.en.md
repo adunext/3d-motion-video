@@ -2,9 +2,15 @@
 
 [中文](README.md) · [Skill](skills/3d-motion-video/SKILL.md) · [Technical principles (Chinese)](PRINCIPLES.md) · [Verification (Chinese)](CHECKS.md)
 
+## [Download the 2026 Time Train template](https://github.com/adunext/3d-motion-video/releases/download/time-train-v1.0.0/time-train-2026.motion)
+
+Replace a photo and a video for each month in ADu Director, or use a local AI assistant with the [Python script and instructions](templates/time-train/). [Watch the 13.5-second preview](https://github.com/adunext/3d-motion-video/releases/download/time-train-v1.0.0/time-train-preview.mp4).
+
+## Protocol and Skill
+
 What should a talking-head video show when a camera leaves its screen for three seconds and comes back? How can a change in a data series update both an object's height and its label?
 
-This draft describes a shared timeline for speech, media surfaces, objects, camera motion, captions and audio. It includes the design principles, observable checks and an installable Agent Skill. Scene templates, assets, product code and runtime implementations remain outside this release. The draft does not define a portable file format.
+This draft describes a shared timeline for speech, media surfaces, objects, camera motion, captions and audio. It includes the design principles, observable checks and an installable Agent Skill. Time Train ships separately as a source-included .motion example for ADu Director. The draft does not define a portable file format.
 
 ## Install the Skill
 
